@@ -1,0 +1,14 @@
+Delta Rice Pilot | Calibration record | Synthetic field report
+1. Gauge comparison
+
+A bench comparison against a reference ruler found a positive offset of two millimetres on gauge G04. The technician added a correction note to the equipment register. This comparison applies only to the instrument listed on this sheet.
+
+Delta Rice Pilot | Calibration record | Synthetic field report
+2. Logger timing
+
+The field logger clock drifted by ninety seconds during the seven-day comparison. The technician synchronized the clock before redeployment and preserved the original timestamp column. The corrected timestamp is stored in a separate column.
+
+Delta Rice Pilot | Calibration record | Synthetic field report
+3. Retired equipment
+
+A fractured casing was found on probe P09. The technician quarantined the probe and fitted spare P11. Readings from the retired unit after the damage date were excluded from the summary. The supervisor recorded the swap in the inventory.

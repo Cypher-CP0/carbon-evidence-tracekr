@@ -1,0 +1,14 @@
+Delta Rice Pilot | Field monitoring log | Synthetic field report
+1. Installation and reference
+
+Field crew installed perforated observation tubes at plots A01, A02 and A03 on 3 August. Each tube had a zero mark aligned with the soil surface. Readings in the field notebook are centimetres below that mark. Staff recorded the plot identifier before transcribing each depth.
+
+Delta Rice Pilot | Field monitoring log | Synthetic field report
+2. Drying observations
+
+On 18 August, plot A03 reached 16 cm below the soil surface. Field technician Isha signed the entry at 08:20. The morning reading preceded any irrigation. A02 measured 11 cm during the same visit. A handwritten correction changed the A03 unit from mm to cm and was initialled by the observer.
+
+Delta Rice Pilot | Field monitoring log | Synthetic field report
+3. Missing observations
+
+A blocked footbridge prevented access to plot A01 on 22 August. Staff marked that reading missing and left the numeric field blank. A later reading on 23 August was entered separately. The monitoring team did not impute a depth for the missed visit.

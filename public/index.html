@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173c34">
+  <title>Carbon Evidence · Review workspace</title>
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to review workspace</a>
+  <header class="mast">
+    <div class="wrap mast-inner">
+      <div class="brand"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>Carbon Evidence</div>
+      <span class="mast-caption">Project workspace</span>
+      <div class="project-picker">
+        <label for="projects">Project</label><select id="projects" aria-label="Current project"></select>
+        <button id="new-project" class="mast-add" type="button" title="Create project" aria-label="Create project">+</button>
+      </div>
+    </div>
+  </header>
+  <main class="wrap main" id="main">
+    <div class="page-heading">
+      <div><p class="eyebrow" id="project-name">Project workspace</p><h1>Evidence review</h1></div>
+      <div class="actions"><button type="button" class="button light" id="upload">Upload report</button><button type="button" class="button primary" id="new-claim">New claim</button></div>
+    </div>
+    <nav class="views" aria-label="Workspace views">
+      <button type="button" data-view="claims" aria-current="page">Claim register</button>
+      <button type="button" data-view="docs">Evidence library</button>
+    </nav>
+    <div id="alert" role="alert" hidden></div>
+    <section id="workspace" aria-live="off"><p class="empty">Opening project…</p></section>
+  </main>
+  <dialog id="modal" aria-labelledby="modal-title">
+    <div class="dialog-head"><h2 id="modal-title"></h2><button type="button" aria-label="Close dialog" id="modal-close" class="close">×</button></div>
+    <div id="modal-body"></div>
+  </dialog>
+  <div role="status" id="toast" hidden></div>
+</body>
+</html>
